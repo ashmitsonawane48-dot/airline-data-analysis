@@ -5,10 +5,10 @@ An analysis of about 3 lakh (300,000) domestic flight records between six Indian
 ## Dashboard
 
 ### Overview
-![Overview dashboard](images/overview-dashboard.png)
+[![Overview dashboard](images/overview-dashboard.png)](https://github.com/ashmitsonawane48-dot/airline-data-analysis/blob/main/overview-dashboard.png)
 
 ### Trip Details
-![Trip details dashboard](images/trip-details-dashboard.png)
+[![Trip details dashboard](images/trip-details-dashboard.png)](https://github.com/ashmitsonawane48-dot/airline-data-analysis/blob/main/trip-details-dashboard.png)
 
 ## Questions explored
 - Which airlines have the most flights?
